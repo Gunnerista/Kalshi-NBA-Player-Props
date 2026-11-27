@@ -1,14 +1,14 @@
 # Kalshi NBA Player Props
 
-A first side project, started for the wrong reasons and finished for the right ones.
+An engineering retrospective on building, testing, and pausing an NBA market prediction system.
+Start with [The Price Was Wrong](logs/2026-04-04-the-price-was-wrong.md) for a concrete example of how a pricing discrepancy changed the design. This is not a runnable trading system or evidence of profitability.
 
 Some friends and I had been trading small NBA player props on Kalshi for fun — five-dollar
 bets to make the games more interesting. One evening I started wondering whether
 something more disciplined than "guess and click" could actually find edge in those
 markets, and whether I could build it myself.
 
-It turned into a thirty-day experiment. Vibe coded nights and weekends, deployed to
-live capital for a month, and now paused. This repository is the public log — five
+It turned into a thirty-day experiment. Built with AI assistance, tested with live capital during the experiment, and now paused. This repository is the public log — five
 chapters of real-time engineering notes, plus errata when I had to correct myself, plus
 a closing chapter on why the bottom-line P&L is not published.
 
